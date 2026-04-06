@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Solarwaterworld AG – Berlins führende Solar-Schifffahrt. Emissionsfreie Schiffstouren, Charter und Bootsverleih auf der Spree.">
+  <title>Solarwaterworld AG – Solar-Ahoi. Schifffahrt neu erleben.</title>
+
+  <!-- Google Fonts (CDN, keine JS-Bibliothek) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =============================================
+       NAVIGATION
+  ============================================== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="nav__container">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav__logo" aria-label="Solarwaterworld – zur Startseite">
+        <span class="nav__logo-sun" aria-hidden="true"></span>
+        <span class="nav__logo-text">Solar<strong>water</strong>world</span>
+      </a>
+
+      <!-- Links -->
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#touren"      class="nav__link">Touren</a></li>
+        <li><a href="#flotte"      class="nav__link">Flotte</a></li>
+        <li><a href="#charter"     class="nav__link">Charter</a></li>
+        <li><a href="#unternehmen" class="nav__link">Unternehmen</a></li>
+        <li><a href="#presse"      class="nav__link">Presse</a></li>
+        <li><a href="#kontakt"     class="nav__link nav__link--cta">Kontakt</a></li>
+      </ul>
+
+      <!-- Burger (Mobile) -->
+      <button class="nav__burger" id="navBurger"
+        aria-label="Menü öffnen"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+
+  <!-- =============================================
+       HERO
+  ============================================== -->
+  <header class="hero" id="hero" role="banner">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__sun-glow"></div>
+      <div class="hero__particles" id="heroParticles"></div>
+    </div>
+
+    <div class="hero__content">
+      <p  class="hero__eyebrow animate-in">Solar-Ahoi.</p>
+      <h1 class="hero__title   animate-in">
+        Schifffahrt<br><em>neu erleben.</em>
+      </h1>
+      <p class="hero__subtitle animate-in">
+        Berlins führende Solar-Schifffahrt — emissionsfrei, lautlos<br>
+        und unvergesslich. Auf der Spree, mit reiner Solarenergie.
+      </p>
+      <div class="hero__actions animate-in">
+        <a href="#touren"  class="btn btn--primary">Tickets kaufen</a>
+        <a href="#charter" class="btn btn--outline">Schiff chartern</a>
+      </div>
+    </div>
+
+    <!-- Wellen-Divider -->
+    <div class="hero__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,50 C240,100 480,10 720,50 C960,90 1200,10 1440,50 L1440,100 L0,100 Z"
+              fill="var(--c-bg)"/>
+        <path d="M0,70 C240,30 480,100 720,70 C960,40 1200,100 1440,70 L1440,100 L0,100 Z"
+              fill="var(--c-bg)" opacity="0.45"/>
+      </svg>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- =============================================
+         HIGHLIGHTS / STATS
+    ============================================== -->
+    <section class="highlights" id="highlights" aria-label="Zahlen und Fakten">
+      <div class="container">
+        <div class="highlights__grid">
+
+          <div class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">🌍</span>
+            <div class="stat-card__number">
+              <span class="counter" data-count="100">0</span><span>%</span>
+            </div>
+            <p class="stat-card__label">Solar-elektrisch</p>
+          </div>
+
+          <div class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">🚢</span>
+            <div class="stat-card__number">
+              <span class="counter" data-count="3">0</span>
+            </div>
+            <p class="stat-card__label">Solarschiffe</p>
+          </div>
+
+          <div class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">🌐</span>
+            <div class="stat-card__number">
+              <span class="counter" data-count="7">0</span>
+            </div>
+            <p class="stat-card__label">Audioguide-Sprachen</p>
+          </div>
+
+          <div class="stat-card reveal">
+            <span class="stat-card__icon" aria-hidden="true">👥</span>
+            <div class="stat-card__number">
+              <span class="counter" data-count="180">0</span>
+            </div>
+            <p class="stat-card__label">Max. Passagiere</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         TOUREN
+    ============================================== -->
+    <section class="touren" id="touren" aria-labelledby="touren-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-tag">Schiffstouren</span>
+          <h2 id="touren-title" class="section-title">Berlin vom Wasser aus</h2>
+          <p class="section-sub">
+            Entdecke die Hauptstadt auf emissionsfreien Solarschiffen —
+            lautlos, eindrucksvoll, mitten durch Berlins Geschichte.
+          </p>
+        </header>
+
+        <div class="touren__grid">
+
+          <!-- Tour 1 -->
+          <article class="tour-card reveal" aria-label="Berlin Highlight Tour">
+            <div class="tour-card__badge">Beliebt</div>
+            <div class="tour-card__visual tour-card__visual--1" aria-hidden="true"></div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Berlin Highlight Tour</h3>
+              <p class="tour-card__desc">
+                Die klassische Stadtfahrt — vorbei an Oberbaumbrücke, East Side Gallery,
+                Museumsinsel und Reichstag. Für bis zu 90 Gäste.
+              </p>
+              <ul class="tour-card__meta" role="list">
+                <li><span aria-hidden="true">⏱</span> 2,5 Stunden</li>
+                <li><span aria-hidden="true">👥</span> bis 90 Personen</li>
+                <li><span aria-hidden="true">🕐</span> 12:00 / 15:00 Uhr</li>
+                <li><span aria-hidden="true">♿</span> Barrierefrei</li>
+              </ul>
+              <div class="tour-card__footer">
+                <div class="tour-card__price">
+                  <span class="price__from">ab</span>
+                  <span class="price__value">29,50 €</span>
+                  <span class="price__unit">/ Person</span>
+                </div>
+                <a href="https://www.solarwaterworld.de/schiffstouren/tickets-kaufen/#tickets-kaufen/"
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener">
+                  Tickets
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tour 2 -->
+          <article class="tour-card reveal" aria-label="Exclusive Highlight Tour">
+            <div class="tour-card__visual tour-card__visual--2" aria-hidden="true"></div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Exclusive Highlight Tour</h3>
+              <p class="tour-card__desc">
+                Kleingruppen-Erlebnis auf dem SunCat 46 — mit Halt am historischen
+                Fischerinsel-Hafen. Mehr Intimität, mehr Erlebnis.
+              </p>
+              <ul class="tour-card__meta" role="list">
+                <li><span aria-hidden="true">⏱</span> 2,5 Stunden</li>
+                <li><span aria-hidden="true">👥</span> bis 36 Personen</li>
+                <li><span aria-hidden="true">🕐</span> 10:00 / 13:00 / 16:00 Uhr</li>
+                <li><span aria-hidden="true">♿</span> Barrierefrei</li>
+              </ul>
+              <div class="tour-card__footer">
+                <div class="tour-card__price">
+                  <span class="price__from">ab</span>
+                  <span class="price__value">35,50 €</span>
+                  <span class="price__unit">/ Person</span>
+                </div>
+                <a href="https://www.solarwaterworld.de/schiffstouren/tickets-kaufen/#tickets-kaufen/"
+                   class="btn btn--primary btn--sm" target="_blank" rel="noopener">
+                  Tickets
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tour 3 -->
+          <article class="tour-card reveal" aria-label="Sunset Tour">
+            <div class="tour-card__visual tour-card__visual--3" aria-hidden="true"></div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Sunset Tour</h3>
+              <p class="tour-card__desc">
+                Berlin im goldenen Abendlicht — das Leuchten der Sonne auf der Spree
+                macht jeden Abend zu einem unvergesslichen Moment.
+              </p>
+              <ul class="tour-card__meta" role="list">
+                <li><span aria-hidden="true">⏱</span> 2,5 Stunden</li>
+                <li><span aria-hidden="true">🌅</span> Groß & Klein</li>
+                <li><span aria-hidden="true">🕐</span> 18:30 / 19:30 Uhr</li>
+                <li><span aria-hidden="true">✨</span> Abend-Highlights</li>
+              </ul>
+              <div class="tour-card__footer">
+                <div class="tour-card__price">
+                  <span class="price__value">Auf Anfrage</span>
+                </div>
+                <a href="#kontakt" class="btn btn--outline btn--sm">Anfragen</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tour 4 -->
+          <article class="tour-card reveal" aria-label="Abend-Illumination Tour">
+            <div class="tour-card__visual tour-card__visual--4" aria-hidden="true"></div>
+            <div class="tour-card__body">
+              <h3 class="tour-card__title">Abend-Illumination</h3>
+              <p class="tour-card__desc">
+                Ein Konvoi aus 3–4 beleuchteten Schiffen zieht durch das nächtliche Berlin —
+                ein einzigartiges Spektakel auf dem Wasser.
+              </p>
+              <ul class="tour-card__meta" role="list">
+                <li><span aria-hidden="true">⏱</span> 2,5 Stunden</li>
+                <li><span aria-hidden="true">🚢</span> Konvoi: 3–4 Schiffe</li>
+                <li><span aria-hidden="true">🕐</span> 20:00 Uhr</li>
+                <li><span aria-hidden="true">💡</span> Licht-Spektakel</li>
+              </ul>
+              <div class="tour-card__footer">
+                <div class="tour-card__price">
+                  <span class="price__value">Auf Anfrage</span>
+                </div>
+                <a href="#kontakt" class="btn btn--outline btn--sm">Anfragen</a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /touren__grid -->
+
+        <!-- Audioguide-Hinweis -->
+        <div class="info-strip reveal">
+          <span aria-hidden="true">🎧</span>
+          <p>
+            <strong>Audioguide inklusive</strong> — in 7 Sprachen:
+            Deutsch, Englisch, Französisch, Spanisch, Italienisch, Russisch, Hebräisch
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         FLOTTE
+    ============================================== -->
+    <section class="flotte" id="flotte" aria-labelledby="flotte-title">
+      <div class="flotte__deco" aria-hidden="true"></div>
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-tag">Unsere Flotte</span>
+          <h2 id="flotte-title" class="section-title">Drei Schiffe. Eine Mission.</h2>
+          <p class="section-sub">100 % solar-elektrisch — emissionsfrei, lautlos, klimaneutral.</p>
+        </header>
+
+        <!-- Tabs -->
+        <div class="flotte__tabs" role="tablist" aria-label="Schiff auswählen">
+          <button class="flotte__tab flotte__tab--active"
+            role="tab" aria-selected="true"
+            aria-controls="panel-suncat46"
+            data-ship="suncat46">SunCat 46</button>
+          <button class="flotte__tab"
+            role="tab" aria-selected="false"
+            aria-controls="panel-solon"
+            data-ship="solon">SunCat 58 Solon</button>
+          <button class="flotte__tab"
+            role="tab" aria-selected="false"
+            aria-controls="panel-hermine"
+            data-ship="hermine">SunCat 120 Hermine</button>
+        </div>
+
+        <!-- Ship Panels -->
+        <div class="flotte__panels">
+
+          <!-- Panel 1: SunCat 46 -->
+          <div class="ship-panel ship-panel--active"
+            id="panel-suncat46" role="tabpanel">
+            <div class="ship-panel__visual">
+              <div class="ship-panel__img ship-panel__img--suncat46" aria-hidden="true">
+                <span class="ship-panel__caption">Berlins erstes klimaneutrales Fahrgastschiff</span>
+              </div>
+            </div>
+            <div class="ship-panel__info">
+              <h3 class="ship-panel__name">SunCat 46</h3>
+              <p class="ship-panel__since">Zertifiziert seit 2014</p>
+              <p class="ship-panel__desc">
+                Das Pionier-Schiff der Flotte. Kompakt, wendig und ideal für Kleingruppen —
+                das erste klimaneutrale Fahrgastschiff Berlins.
+              </p>
+              <div class="ship-panel__specs">
+                <div class="spec">
+                  <span class="spec__label">Kapazität</span>
+                  <span class="spec__value">bis 46 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Empfohlen (Sommer)</span>
+                  <span class="spec__value">36 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Empfohlen (Winter)</span>
+                  <span class="spec__value">20 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Besatzung</span>
+                  <span class="spec__value">Kapitän + Service</span>
+                </div>
+              </div>
+              <ul class="ship-panel__features" role="list">
+                <li>Barrierefrei (inkl. WC)</li>
+                <li>Innen- & Außenlautsprecher</li>
+                <li>Farbige Innenbeleuchtung</li>
+                <li>4 Bestuhlung-Varianten</li>
+                <li>Bar & Catering</li>
+                <li>WLAN (gegen Aufpreis)</li>
+              </ul>
+              <a href="#kontakt" class="btn btn--primary">Charter anfragen</a>
+            </div>
+          </div>
+
+          <!-- Panel 2: SunCat 58 Solon -->
+          <div class="ship-panel" id="panel-solon" role="tabpanel">
+            <div class="ship-panel__visual">
+              <div class="ship-panel__img ship-panel__img--solon" aria-hidden="true">
+                <span class="ship-panel__caption">Getauft von Berlins Bürgermeister, 2010</span>
+              </div>
+            </div>
+            <div class="ship-panel__info">
+              <h3 class="ship-panel__name">SunCat 58 <em>Solon</em></h3>
+              <p class="ship-panel__since">Im Betrieb seit 2010</p>
+              <p class="ship-panel__desc">
+                Das Flaggschiff der Gründungsjahre — persönlich vom Berliner Bürgermeister
+                getauft. Für Gruppen mit hohem Anspruch an Atmosphäre.
+              </p>
+              <div class="ship-panel__specs">
+                <div class="spec">
+                  <span class="spec__label">Kapazität</span>
+                  <span class="spec__value">bis 55 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Empfohlen (Sommer)</span>
+                  <span class="spec__value">45 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Empfohlen (Winter)</span>
+                  <span class="spec__value">26 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Außensitzplätze</span>
+                  <span class="spec__value">25 Stühle</span>
+                </div>
+              </div>
+              <ul class="ship-panel__features" role="list">
+                <li>Barrierefrei (inkl. WC)</li>
+                <li>Innen- & Außen-Soundsystem</li>
+                <li>Farbige Innenbeleuchtung</li>
+                <li>4 Bestuhlung-Varianten</li>
+                <li>Bar & Catering</li>
+                <li>WLAN (gegen Aufpreis)</li>
+              </ul>
+              <a href="#kontakt" class="btn btn--primary">Charter anfragen</a>
+            </div>
+          </div>
+
+          <!-- Panel 3: SunCat 120 Hermine -->
+          <div class="ship-panel" id="panel-hermine" role="tabpanel">
+            <div class="ship-panel__visual">
+              <div class="ship-panel__img ship-panel__img--hermine" aria-hidden="true">
+                <span class="ship-panel__caption">Berlins modernstes Solarschiff — seit 2020</span>
+              </div>
+            </div>
+            <div class="ship-panel__info">
+              <h3 class="ship-panel__name">SunCat 120 <em>Hermine</em></h3>
+              <p class="ship-panel__since">Im Betrieb seit 2020</p>
+              <p class="ship-panel__desc">
+                Das Flaggschiff der modernen Flotte. Groß, elegant und voll ausgestattet —
+                für unvergessliche Großevents auf der Spree.
+              </p>
+              <div class="ship-panel__specs">
+                <div class="spec">
+                  <span class="spec__label">Kapazität</span>
+                  <span class="spec__value">bis 180 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Empfohlen (Sommer)</span>
+                  <span class="spec__value">130–140 Pers.</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Sitzessen max.</span>
+                  <span class="spec__value">44 Plätze</span>
+                </div>
+                <div class="spec">
+                  <span class="spec__label">Bestuhlung-Layouts</span>
+                  <span class="spec__value">14 Varianten</span>
+                </div>
+              </div>
+              <ul class="ship-panel__features" role="list">
+                <li>2 Bars (innen & außen)</li>
+                <li>Innen- & Außen-Tanzfläche</li>
+                <li>Überdachte Außensitzplätze</li>
+                <li>Barrierefrei (inkl. WC)</li>
+                <li>Farbige Innenbeleuchtung</li>
+                <li>WLAN (gegen Aufpreis)</li>
+              </ul>
+              <a href="#kontakt" class="btn btn--primary">Charter anfragen</a>
+            </div>
+          </div>
+
+        </div><!-- /flotte__panels -->
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         CHARTER
+    ============================================== -->
+    <section class="charter" id="charter" aria-labelledby="charter-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-tag">Charter</span>
+          <h2 id="charter-title" class="section-title">Ihr Schiff. Ihr Event.</h2>
+          <p class="section-sub">
+            Von der Geburtstagsfeier bis zur Firmenkonferenz — wir machen
+            Ihr Event auf der Spree unvergesslich.
+          </p>
+        </header>
+
+        <div class="charter__events">
+          <div class="event-card reveal">
+            <span class="event-card__icon" aria-hidden="true">🎂</span>
+            <h3 class="event-card__title">Geburtstag</h3>
+            <p class="event-card__desc">Mit Wunsch-Route, Catering und DJ — feiern Sie Ihren besonderen Tag auf dem Wasser.</p>
+          </div>
+          <div class="event-card reveal">
+            <span class="event-card__icon" aria-hidden="true">💍</span>
+            <h3 class="event-card__title">Hochzeit</h3>
+            <p class="event-card__desc">Berlin als Kulisse für Ihren schönsten Tag — lautlos und romantisch auf der Spree.</p>
+          </div>
+          <div class="event-card reveal">
+            <span class="event-card__icon" aria-hidden="true">🏢</span>
+            <h3 class="event-card__title">Firmenevent</h3>
+            <p class="event-card__desc">Teambuilding, Jahresfeier oder Konferenz — auch mit Präsentationstechnik und Monitor.</p>
+          </div>
+          <div class="event-card reveal">
+            <span class="event-card__icon" aria-hidden="true">🌅</span>
+            <h3 class="event-card__title">Private Feier</h3>
+            <p class="event-card__desc">Flexibel buchbar — morgens, nachmittags oder abends. Sie wählen Route und Stimmung.</p>
+          </div>
+        </div>
+
+        <!-- Was ist inklusive -->
+        <div class="charter__includes reveal">
+          <h3 class="charter__includes-title">Was inklusive ist</h3>
+          <div class="includes-grid">
+            <div class="include-item include-item--yes">Kapitän & Servicepersonal</div>
+            <div class="include-item include-item--yes">Getränkeservice an Bord</div>
+            <div class="include-item include-item--yes">Barrierefreier Zugang (inkl. WC)</div>
+            <div class="include-item include-item--yes">Soundsystem (innen & außen)</div>
+            <div class="include-item include-item--yes">Farbige Innenbeleuchtung</div>
+            <div class="include-item include-item--yes">Individuelle Routenwahl</div>
+            <div class="include-item include-item--opt">Catering auf Anfrage</div>
+            <div class="include-item include-item--opt">DJ-Service auf Anfrage</div>
+            <div class="include-item include-item--opt">WLAN gegen Aufpreis</div>
+          </div>
+        </div>
+
+        <div class="charter__cta reveal">
+          <a href="#kontakt" class="btn btn--primary btn--lg">Charter anfragen</a>
+          <a href="https://www.solarwaterworld.de/charter/faqs/" class="btn btn--ghost"
+             target="_blank" rel="noopener">FAQ Charter</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         UNTERNEHMEN / ÜBER UNS
+    ============================================== -->
+    <section class="unternehmen" id="unternehmen" aria-labelledby="unternehmen-title">
+      <!-- Wellen-Trenner oben -->
+      <div class="wave-divider wave-divider--top" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,30 1440,40 L1440,0 L0,0 Z"
+                fill="var(--c-bg)"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="unternehmen__grid">
+
+          <!-- Text -->
+          <div class="unternehmen__text reveal">
+            <span class="section-tag">Unternehmen</span>
+            <h2 id="unternehmen-title" class="section-title">„Wasser ist Leben."</h2>
+            <p class="unternehmen__lead">
+              Wir glauben: Schifffahrt kann emissionsfrei sein.<br>
+              Wir beweisen es täglich — auf der Spree, in Berlin.
+            </p>
+            <p>
+              Solarwaterworld AG betreibt Berlins führende Solar-Flotte für
+              Schiffstouren und Charterveranstaltungen. Mit drei solar-elektrischen
+              Katamaranen verbinden wir Umweltschutz mit echtem Berliner Erlebnis.
+            </p>
+            <p>
+              Über Berlin hinaus beraten wir internationale Märkte — von Dubai bis
+              Botswana — bei der Umstellung auf solar-elektrische Schiffsflotten.
+              Gemeinsam mit DHL liefern wir täglich Pakete emissionsfrei per Solarboot.
+            </p>
+
+            <!-- Team -->
+            <div class="team">
+              <div class="team-member">
+                <div class="team-member__avatar" aria-hidden="true">T</div>
+                <div class="team-member__info">
+                  <strong>Tim-Derek Schultze</strong>
+                  <span>CEO · Business Development & Produktmanagement</span>
+                </div>
+              </div>
+              <div class="team-member">
+                <div class="team-member__avatar" aria-hidden="true">L</div>
+                <div class="team-member__info">
+                  <strong>Louise Ahrens</strong>
+                  <span>CEO · Touren, Charter, Marketing & Personal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Werte -->
+          <div class="unternehmen__values reveal">
+            <h3 class="values__title">Unsere Werte</h3>
+            <div class="value-list">
+              <div class="value-item">
+                <span class="value-item__icon" aria-hidden="true">🌊</span>
+                <div>
+                  <strong>Meeresschutz</strong>
+                  <p>Erhalt mariner Ökosysteme für künftige Generationen.</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <span class="value-item__icon" aria-hidden="true">☀️</span>
+                <div>
+                  <strong>Saubere Energie</strong>
+                  <p>100 % solar-elektrischer Antrieb — keine Emissionen, kein Lärm.</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <span class="value-item__icon" aria-hidden="true">♿</span>
+                <div>
+                  <strong>Inklusion</strong>
+                  <p>Alle Schiffe und Stege vollständig barrierefrei zugänglich.</p>
+                </div>
+              </div>
+              <div class="value-item">
+                <span class="value-item__icon" aria-hidden="true">🔬</span>
+                <div>
+                  <strong>Innovation</strong>
+                  <p>Pioniere der solar-elektrischen Schifffahrt seit 2010.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         PRESSE
+    ============================================== -->
+    <section class="presse" id="presse" aria-labelledby="presse-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-tag">Presse</span>
+          <h2 id="presse-title" class="section-title">Solarwaterworld in den News</h2>
+        </header>
+
+        <div class="presse__grid">
+
+          <article class="press-card reveal">
+            <div class="press-card__img press-card__img--solon"
+              role="img" aria-label="SunCat Solon auf der Spree"></div>
+            <time class="press-card__date" datetime="2024-11-14">Nov 2024</time>
+            <h3 class="press-card__title">Santa kommt per Solarboot</h3>
+            <p class="press-card__desc">Deutsche Post liefert Weihnachtspost nach Himmelpfort, Brandenburg — umweltfreundlich per Solarschiff.</p>
+          </article>
+
+          <article class="press-card reveal">
+            <div class="press-card__img press-card__img--dhl"
+              role="img" aria-label="DHL Solar-Lieferboot auf der Spree"></div>
+            <time class="press-card__date" datetime="2023-08-24">Aug 2023</time>
+            <h3 class="press-card__title">DHL erweitert Solar-Logistik</h3>
+            <p class="press-card__desc">350 von 250.000 Berliner Paketen werden täglich per Solarboot zugestellt — DHL skaliert das Pilotprojekt.</p>
+          </article>
+
+          <article class="press-card reveal">
+            <div class="press-card__img press-card__img--hermine"
+              role="img" aria-label="SunCat 120 Hermine Drohnenaufnahme"></div>
+            <time class="press-card__date" datetime="2022-10-06">Okt 2022</time>
+            <h3 class="press-card__title">Cargo-Partnerschaft startet</h3>
+            <p class="press-card__desc">Solarwaterworld × DHL × BEHALA: Offizieller Startschuss für emissionsfreie Warenlieferung auf Berlins Wasserstraßen.</p>
+          </article>
+
+          <article class="press-card reveal">
+            <div class="press-card__img press-card__img--goboat"
+              role="img" aria-label="GoBoat Picnic-18 am Berliner Osthafen"></div>
+            <time class="press-card__date" datetime="2022-05-06">Mai 2022</time>
+            <h3 class="press-card__title">GoBoat-Partnerschaft am Osthafen</h3>
+            <p class="press-card__desc">Solarwaterworld eröffnet mit dem dänischen Startup GoBoat einen Bootsverleih mit 6 Picnic-18-Booten.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         KONTAKT
+    ============================================== -->
+    <section class="kontakt" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="container">
+
+        <header class="section-header reveal">
+          <span class="section-tag">Kontakt</span>
+          <h2 id="kontakt-title" class="section-title">Schreiben Sie uns</h2>
+          <p class="section-sub">Fragen zu Touren, Charter oder Bootsverleih? Wir antworten schnell.</p>
+        </header>
+
+        <div class="kontakt__grid">
+
+          <!-- Formular -->
+          <div class="kontakt__form-wrap reveal">
+            <form class="kontakt-form" id="kontaktForm" novalidate aria-label="Kontaktformular">
+
+              <div class="form-row form-row--2col">
+                <div class="form-group">
+                  <label for="name" class="form-label">Name *</label>
+                  <input type="text" id="name" name="name" class="form-input"
+                    placeholder="Ihr vollständiger Name"
+                    autocomplete="name" required>
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">E-Mail *</label>
+                  <input type="email" id="email" name="email" class="form-input"
+                    placeholder="ihre@email.de"
+                    autocomplete="email" required>
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row form-row--2col">
+                <div class="form-group">
+                  <label for="telefon" class="form-label">Telefon</label>
+                  <input type="tel" id="telefon" name="telefon" class="form-input"
+                    placeholder="+49 30 …"
+                    autocomplete="tel">
+                </div>
+                <div class="form-group">
+                  <label for="anliegen" class="form-label">Anliegen *</label>
+                  <select id="anliegen" name="anliegen" class="form-input form-select" required>
+                    <option value="" disabled selected>Bitte wählen …</option>
+                    <option value="tour">Schiffstour / Tickets</option>
+                    <option value="charter">Charter / Veranstaltung</option>
+                    <option value="bootsverleih">Bootsverleih</option>
+                    <option value="presse">Presse / Medien</option>
+                    <option value="sonstiges">Sonstiges</option>
+                  </select>
+                  <span class="form-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="nachricht" class="form-label">Nachricht *</label>
+                <textarea id="nachricht" name="nachricht" class="form-input form-textarea"
+                  placeholder="Wie können wir Ihnen helfen?"
+                  rows="5" required></textarea>
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group form-group--check">
+                <input type="checkbox" id="datenschutz" name="datenschutz"
+                  class="form-checkbox" required>
+                <label for="datenschutz" class="form-label form-label--check">
+                  Ich habe die
+                  <a href="https://www.solarwaterworld.de/datenschutzbestimmungen/"
+                     target="_blank" rel="noopener">Datenschutzbestimmungen</a>
+                  gelesen und akzeptiere diese. *
+                </label>
+                <span class="form-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                Nachricht senden
+              </button>
+
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+                ✓ Ihre Nachricht wurde gesendet — wir melden uns in Kürze!
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Kontaktinfos -->
+          <aside class="kontakt__info reveal" aria-label="Kontaktinformationen">
+
+            <div class="contact-card">
+              <h3 class="contact-card__title">Direkt kontaktieren</h3>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">📍</span>
+                <address>
+                  <strong>Büro</strong><br>
+                  Schlesische Straße 28<br>10997 Berlin
+                </address>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">⚓</span>
+                <address>
+                  <strong>Hafen & Abfahrt</strong><br>
+                  Stralauer Allee 3<br>10245 Berlin (hinter nhow Hotel)
+                </address>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Telefon</strong><br>
+                  <a href="tel:+4930814534960">+49 (0)30 814 534 960</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item__icon" aria-hidden="true">✉️</span>
+                <div>
+                  <strong>E-Mail</strong><br>
+                  <a href="mailto:info@solarwaterworld.de">info@solarwaterworld.de</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-card contact-card--social">
+              <h3 class="contact-card__title">Social Media</h3>
+              <a href="https://www.instagram.com/solarwaterworld/"
+                class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+                <span aria-hidden="true">📸</span> @solarwaterworld
+              </a>
+              <a href="https://www.facebook.com/solarwaterworld.de/"
+                class="social-link" target="_blank" rel="noopener" aria-label="Facebook">
+                <span aria-hidden="true">👤</span> solarwaterworld.de
+              </a>
+            </div>
+
+          </aside>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,0 720,80 1080,40 C1260,20 1380,60 1440,40 L1440,80 L0,80 Z"
+              fill="var(--c-footer)"/>
+      </svg>
+    </div>
+
+    <div class="footer__body">
+      <div class="container">
+        <div class="footer__grid">
+
+          <div class="footer__brand">
+            <a href="#hero" class="footer__logo" aria-label="Solarwaterworld Startseite">
+              <span aria-hidden="true">☀️</span> Solarwaterworld AG
+            </a>
+            <p class="footer__tagline">Solar-Ahoi. Schifffahrt neu erleben.</p>
+            <p class="footer__mission">Berlins führende emissionsfreie Schifffahrt — seit 2010.</p>
+          </div>
+
+          <nav class="footer__nav" aria-label="Angebote">
+            <h4 class="footer__nav-title">Angebote</h4>
+            <ul role="list">
+              <li><a href="#touren">Schiffstouren</a></li>
+              <li><a href="#flotte">Unsere Flotte</a></li>
+              <li><a href="#charter">Charter</a></li>
+              <li><a href="https://sunboote.de/de/berlin-kopenick" target="_blank" rel="noopener">Bootsverleih</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__nav" aria-label="Unternehmen">
+            <h4 class="footer__nav-title">Unternehmen</h4>
+            <ul role="list">
+              <li><a href="#unternehmen">Über uns</a></li>
+              <li><a href="#presse">Presse</a></li>
+              <li><a href="https://www.solarwaterworld.de/jobs/" target="_blank" rel="noopener">Jobs</a></li>
+              <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+          </nav>
+
+          <nav class="footer__nav" aria-label="Rechtliches">
+            <h4 class="footer__nav-title">Rechtliches</h4>
+            <ul role="list">
+              <li><a href="https://www.solarwaterworld.de/impressum/" target="_blank" rel="noopener">Impressum</a></li>
+              <li><a href="https://www.solarwaterworld.de/datenschutzbestimmungen/" target="_blank" rel="noopener">Datenschutz</a></li>
+              <li><a href="https://www.solarwaterworld.de/agbs/" target="_blank" rel="noopener">AGB</a></li>
+            </ul>
+          </nav>
+
+        </div>
+
+        <div class="footer__bottom">
+          <p>© 2025 Solarwaterworld AG · Alle Rechte vorbehalten</p>
+          <p>Stralauer Allee 3, 10245 Berlin ·
+            <a href="tel:+4930814534960">+49 (0)30 814 534 960</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scroll-to-Top Button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Nach oben scrollen" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
